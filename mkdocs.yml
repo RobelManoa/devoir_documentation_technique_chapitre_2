@@ -1,0 +1,29 @@
+site_name: Documentation technique Grandval
+site_description: Architecture documentaire pour le module de gestion des interventions voirie
+
+theme:
+  name: readthedocs
+
+nav:
+  - Accueil: index.md
+  - Tutoriels:
+      - Vue d'ensemble: tutorials/index.md
+      - Prise en main: tutorials/prise-en-main.md
+  - Guides pratiques:
+      - Vue d'ensemble: how-to/index.md
+      - Déposer un signalement: how-to/deposer-un-signalement.md
+  - Référence:
+      - Vue d'ensemble: reference/index.md
+      - API interventions: reference/api-interventions.md
+  - Explications:
+      - Vue d'ensemble: explanation/index.md
+      - Architecture documentaire: explanation/architecture-documentaire.md
+  - Décisions:
+      - Vue d'ensemble: adr/index.md
+      - ADR 0001 - Choisir MkDocs: adr/0001-choisir-mkdocs.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
